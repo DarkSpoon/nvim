@@ -1,6 +1,7 @@
 local map = vim.keymap.set
 local Snacks = require("snacks")
 local MiniInput = require("mini.input")
+local mc_ns = vim.api.nvim_create_namespace('nvim.multicursor')
 
 -- Snagged from LazyVim config --
 --Better up/down
@@ -182,6 +183,8 @@ map('n', "<leader>gB", function() Snacks.gitbrowse() end, { desc = "Git Browse" 
 map('n', "<leader>gg", function() Snacks.lazygit() end, { desc = "Lazygit" })
 
 -- fuck q
-map({'n','v',}, 'Q', 'q', { desc = "Record macro with Q" })
 map({'n','v',}, '<leader>q', 'q', { desc = "Record Macro" })
-map({'n','v',}, 'q', '<Nop>', { desc = "disable macro recording with q" })
+
+-- Multicursor
+map({'n','v',}, 'q', 'Q', { desc = "Drop a cursor" })
+map({'n','v',}, 'Q', function() vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1) end, { desc = "Clear cursors" })

@@ -40,6 +40,7 @@ wk.setup({
                 },
                 -- better descriptions
                 { "gx", desc = "Open with system app" },
+                { "zq", desc = "Multicursor" },
             },
         },
 })
