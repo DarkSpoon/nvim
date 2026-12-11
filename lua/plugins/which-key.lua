@@ -14,6 +14,7 @@ wk.setup({
                 { "<leader>g", group = "git" },
                 { "<leader>gh", group = "hunks" },
                 { "<leader>m", group = "move" },
+                { "<leader>q", group = "multicursor" },
                 { "<leader>s", group = "search" },
                 { "<leader>u", group = "ui" },
                 { "<leader>x", group = "diagnostics/quickfix" },

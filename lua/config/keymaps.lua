@@ -183,9 +183,12 @@ map('n', "<leader>gB", function() Snacks.gitbrowse() end, { desc = "Git Browse" 
 map('n', "<leader>gg", function() Snacks.lazygit() end, { desc = "Lazygit" })
 
 -- fuck q
-map({'n','v',}, '<leader>q', 'q', { desc = "Record Macro" })
+map({'n','v',}, 'Q', 'q', { desc = "Record Macro" })
+map({'n','v',}, '<leader>Q', 'q', { desc = "Record Macro" })
 
 --  Multicursor
 map({'n','v',}, 'q', 'Q', { desc = "Drop a cursor" })
-map({'n','v',}, 'Q', function() vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1) end, { desc = "Clear cursors" })
+map({'n','v',}, '<leader>qq', 'Q', { desc = "Toggle cursor" })
+map({'n','v',}, 'ql', function() vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1) end, { desc = "Clear cursors" })
+map({'n','v',}, '<leader>ql', function() vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1) end, { desc = "Clear all cursors" })
 map('n', '<C-n>', 'Qn',{ desc = "Place multicursor at cursor and move to next search result" })
