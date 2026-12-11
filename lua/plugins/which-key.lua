@@ -42,6 +42,8 @@ wk.setup({
                 -- better descriptions
                 { "gx", desc = "Open with system app" },
                 { "zq", desc = "Multicursor" },
+                { "zqg", desc = "global" },
+                { "zqgn", desc = "Toggle cursors at all matches" },
             },
         },
 })
